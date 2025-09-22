@@ -1,0 +1,17 @@
+[project]
+name = "rocket-league-replay-machine-learning"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Marco Griep", email = "m.griep@student.vu.nl" }
+]
+requires-python = ">=3.12"
+dependencies = []
+
+[project.scripts]
+rocket-league-replay-machine-learning = "rocket_league_replay_machine_learning:main"
+
+[build-system]
+requires = ["uv_build>=0.8.19,<0.9.0"]
+build-backend = "uv_build"
