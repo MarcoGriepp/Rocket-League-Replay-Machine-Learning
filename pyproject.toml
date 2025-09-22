@@ -7,7 +7,9 @@ authors = [
     { name = "Marco Griep", email = "m.griep@student.vu.nl" }
 ]
 requires-python = ">=3.12"
-dependencies = []
+dependencies = [
+    "torch>=2.8.0",
+]
 
 [project.scripts]
 rocket-league-replay-machine-learning = "rocket_league_replay_machine_learning:main"
